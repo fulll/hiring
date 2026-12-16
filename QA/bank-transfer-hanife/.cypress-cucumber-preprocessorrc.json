@@ -1,0 +1,5 @@
+{
+  "stepDefinitions": [
+    "e2e/**/*.steps.js"
+  ]
+}

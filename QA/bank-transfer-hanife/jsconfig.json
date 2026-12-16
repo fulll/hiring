@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "checkJs": false,
+    "types": ["cypress", "node"]
+  },
+  "include": ["cypress.config.js", "e2e/**/*.js"]
+}

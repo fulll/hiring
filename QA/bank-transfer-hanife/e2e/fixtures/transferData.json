@@ -1,0 +1,23 @@
+{
+  "users": {
+    "Administrator": {
+      "email": "admin@company.internal",
+      "role": "Administrator"
+    },
+    "Purchase Manager": {
+      "email": "buyer@company.internal",
+      "role": "Purchase Manager"
+    },
+    "Viewer": {
+      "email": "viewer@company.internal",
+      "role": "Viewer"
+    }
+  },
+  "validTransfer": {
+    "beneficiaryName": "Acme Supplies SAS",
+    "iban": "FR7630006000011234567890189",
+    "label": "Invoice2026001",
+    "amount": "1500.50",
+    "mode": "Instant"
+  }
+}
