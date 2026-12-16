@@ -1,0 +1,16 @@
+{
+  "name": "fulll-qa-bank-transfer-cypress",
+  "version": "1.0.0",
+  "description": "QA Technical Test - Cypress + Cucumber (Bank Transfer)",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^21.0.3",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.4",
+    "cypress": "^13.17.0",
+    "esbuild": "^0.24.2"
+  }
+}
